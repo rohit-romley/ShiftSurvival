@@ -1,0 +1,12 @@
+---
+description: Read memory-bank at session start
+alwaysApply: true
+---
+
+# Project core
+
+At session start, read `memory-bank/activeContext.md` and `memory-bank/progress.md` before coding.
+
+Follow `docs/product/product-spec.md` for feature scope. Do not expand beyond three panels without updating the spec.
+
+Default demo worker: `W-0001`.

@@ -1,0 +1,7 @@
+{
+  "worker_id": "W-0001",
+  "as_of": "2026-04-28",
+  "note": "Update expected values after implementing compute_safe_to_spend",
+  "expected_amount_cad": -2094.48,
+  "expected_status": "DANGER"
+}

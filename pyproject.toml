@@ -1,0 +1,10 @@
+[project]
+name = "shiftsurvival"
+version = "0.1.0"
+description = "Daily survival dashboard for shift workers"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"

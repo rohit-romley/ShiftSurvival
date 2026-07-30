@@ -1,0 +1,14 @@
+---
+description: Keep memory-bank and CLAUDE.md in sync
+alwaysApply: true
+---
+
+# Memory bank sync
+
+After any feature, test, or architecture change:
+
+1. Update `memory-bank/activeContext.md` and `memory-bank/progress.md`
+2. Update `memory-bank/testPlan.md` if tests were added or completed
+3. Regenerate `CLAUDE.md` between `<!-- SYNC:START -->` and `<!-- SYNC:END -->` (run `./scripts/sync_claude_summary.sh` or edit manually)
+
+Do not mark work complete without these updates.

@@ -1,0 +1,16 @@
+{
+  "plugins": {
+    "superpowers": {
+      "enabled": true
+    },
+    "shadcn": {
+      "enabled": true
+    },
+    "continual-learning": {
+      "enabled": true
+    },
+    "vercel": {
+      "enabled": true
+    }
+  }
+}

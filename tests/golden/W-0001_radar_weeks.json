@@ -1,0 +1,5 @@
+{
+  "worker_id": "W-0001",
+  "note": "Update after implementing compute_rent_weeks",
+  "expected_red_week_starts": ["2026-03-30", "2026-04-27"]
+}

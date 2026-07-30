@@ -1,0 +1,13 @@
+---
+description: ShiftSurvival product constraints
+globs: src/shiftsurvival/**/*
+alwaysApply: false
+---
+
+# Product rules
+
+- No hardcoded per-worker hero values
+- No Streamlit imports in `calculations/`
+- Use explicit null checks; avoid `?.` operator
+- All 6 CSVs must flow through `data_loader.py`
+- UI copy: timing/rent/survival framing, not monthly budget jargon

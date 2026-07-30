@@ -1,0 +1,15 @@
+---
+description: Tests required for calculation changes
+globs: src/shiftsurvival/**/*.py
+alwaysApply: false
+---
+
+# Testing gates
+
+When changing `calculations/` or `data_loader.py`:
+
+- Add or update pytest in `tests/unit/` or `tests/integration/`
+- Update `docs/testing/traceability-matrix.md` status column
+- Run `pytest tests/ -v` before claiming done
+
+Business logic must remain testable without Streamlit.

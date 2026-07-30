@@ -1,0 +1,14 @@
+---
+description: Pre-submission quality bar
+alwaysApply: false
+---
+
+# Submission ready
+
+Before hackathon submit:
+
+1. All Tier 0 items in `tests/rubric/tier0_gate.md` checked
+2. `pytest tests/ -v` passes (non-skipped)
+3. Hosted URL works
+4. Five screenshots per `docs/judging/submission-checklist.md`
+5. Demo script rehearsed (`docs/product/demo-script.md`)
